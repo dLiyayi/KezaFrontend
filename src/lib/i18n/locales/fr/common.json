@@ -1,0 +1,36 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "campaigns": "Campagnes",
+    "howItWorks": "Comment ça marche",
+    "about": "À propos",
+    "contact": "Contact",
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "dashboard": "Tableau de bord",
+    "portfolio": "Portefeuille",
+    "investments": "Investissements",
+    "settings": "Paramètres",
+    "logout": "Déconnexion"
+  },
+  "hero": {
+    "title": "Investissez dans l'avenir de l'Afrique de l'Est",
+    "subtitle": "Rejoignez des milliers d'investisseurs finançant la prochaine génération d'entreprises africaines",
+    "investCta": "Commencer à investir",
+    "raiseCta": "Lever des fonds"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "submit": "Soumettre",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "search": "Rechercher...",
+    "noResults": "Aucun résultat",
+    "viewAll": "Voir tout",
+    "learnMore": "En savoir plus"
+  }
+}

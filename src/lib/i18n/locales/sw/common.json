@@ -1,0 +1,36 @@
+{
+  "nav": {
+    "home": "Nyumbani",
+    "campaigns": "Kampeni",
+    "howItWorks": "Jinsi Inavyofanya Kazi",
+    "about": "Kuhusu Sisi",
+    "contact": "Wasiliana",
+    "login": "Ingia",
+    "register": "Jisajili",
+    "dashboard": "Dashibodi",
+    "portfolio": "Mkusanyiko",
+    "investments": "Uwekezaji",
+    "settings": "Mipangilio",
+    "logout": "Toka"
+  },
+  "hero": {
+    "title": "Wekeza katika Mustakabali wa Afrika Mashariki",
+    "subtitle": "Jiunge na maelfu ya wawekezaji wanaofadhili kizazi kijacho cha biashara za Kiafrika",
+    "investCta": "Anza Kuwekeza",
+    "raiseCta": "Pata Mtaji"
+  },
+  "common": {
+    "loading": "Inapakia...",
+    "error": "Kuna tatizo limetokea",
+    "retry": "Jaribu Tena",
+    "save": "Hifadhi",
+    "cancel": "Ghairi",
+    "submit": "Wasilisha",
+    "next": "Ifuatayo",
+    "previous": "Iliyotangulia",
+    "search": "Tafuta...",
+    "noResults": "Hakuna matokeo",
+    "viewAll": "Tazama Zote",
+    "learnMore": "Jifunze Zaidi"
+  }
+}
